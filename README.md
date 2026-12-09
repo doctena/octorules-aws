@@ -1,6 +1,6 @@
 # octorules-aws
 
-AWS WAF v2 provider for [octorules](https://github.com/doctena-org/octorules) — manages AWS WAF Web ACL rules, Rule Groups, and IP Sets as YAML.
+AWS WAF v2 provider for [octorules](https://github.com/doctena/octorules) — manages AWS WAF Web ACL rules, Rule Groups, and IP Sets as YAML.
 
 ## Installation
 
@@ -98,7 +98,7 @@ Zone files nest all AWS WAF sections under a single `aws:` block.
 
 All phases require `action` to be specified explicitly (no default action).
 
-> **Rule-level metadata:** All AWS WAF rules support the `octorules:` key for per-rule metadata — `ignored: true` to skip a rule during plan/sync, and `included`/`excluded` to restrict rules to specific providers. See [octorules core docs](https://github.com/doctena-org/octorules#rule-level-metadata) for syntax and examples.
+> **Rule-level metadata:** All AWS WAF rules support the `octorules:` key for per-rule metadata — `ignored: true` to skip a rule during plan/sync, and `included`/`excluded` to restrict rules to specific providers. See [octorules core docs](https://github.com/doctena/octorules#rule-level-metadata) for syntax and examples.
 
 ## Custom rulesets (Rule Groups)
 
@@ -228,7 +228,7 @@ Lint rules are registered automatically when octorules-aws is installed. See [do
 ## Development
 
 ```bash
-git clone git@github.com:doctena-org/octorules-aws.git
+git clone git@github.com:doctena/octorules-aws.git
 cd octorules-aws
 python -m venv .venv
 source .venv/bin/activate
