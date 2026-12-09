@@ -9,7 +9,7 @@
 # (AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, AWS_SESSION_TOKEN),
 # ~/.aws/credentials, or IAM roles.
 #
-# Provider docs: https://github.com/doctena-org/octorules-aws
+# Provider docs: https://github.com/doctena/octorules-aws
 
 providers:
   aws:

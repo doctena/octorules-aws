@@ -40,9 +40,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/doctena-org/octorules-aws"
-Repository = "https://github.com/doctena-org/octorules-aws"
-Issues = "https://github.com/doctena-org/octorules-aws/issues"
+Homepage = "https://github.com/doctena/octorules-aws"
+Repository = "https://github.com/doctena/octorules-aws"
+Issues = "https://github.com/doctena/octorules-aws/issues"
 
 [project.entry-points."octorules.providers"]
 aws = "octorules_aws:AwsWafProvider"
